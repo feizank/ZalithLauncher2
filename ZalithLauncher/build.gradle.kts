@@ -240,7 +240,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         versionCode = launcherVersionCode
         versionName = launcherVersionName
-        manifestPlaceholders["TCS Launcher"] = launcherAPPName
+        manifestPlaceholders["launcher_name"] = launcherAPPName
     }
 
     buildTypes {
