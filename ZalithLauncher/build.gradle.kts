@@ -233,7 +233,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = zalithPackageName
+        applicationId = "com.tcs.launcher"
         applicationIdSuffix = ".v2"
         minSdk = 26
         targetSdk = 34
